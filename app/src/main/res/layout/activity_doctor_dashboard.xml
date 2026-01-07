@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Container for Fragments -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_navigation"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Bottom Navigation Mockup -->
+    <LinearLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:background="#FFFFFF"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:elevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView android:id="@+id/iv_nav_home" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_home_teal" app:tint="#4FD3C4" />
+            <TextView android:id="@+id/tv_nav_home" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="10sp" android:textColor="#4FD3C4" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_add_patient"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView android:id="@+id/iv_nav_add" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_add_patient" app:tint="#666666" />
+            <TextView android:id="@+id/tv_nav_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Add Patient" android:textSize="10sp" android:textColor="#666666" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_notifications"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView android:id="@+id/iv_nav_notifications" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_notifications_bell" app:tint="#666666" />
+            <TextView android:id="@+id/tv_nav_notifications" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notifications" android:textSize="10sp" android:textColor="#666666" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_profile"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView android:id="@+id/iv_nav_profile" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_profile_person" app:tint="#666666" />
+            <TextView android:id="@+id/tv_nav_profile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Profile" android:textSize="10sp" android:textColor="#666666" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

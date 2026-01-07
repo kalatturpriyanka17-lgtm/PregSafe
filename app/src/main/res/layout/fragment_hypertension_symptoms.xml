@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFBF5">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="8dp"
+            android:src="@drawable/ic_back_arrow"
+            app:tint="#333333" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Symptom Check"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select any symptoms you are experiencing"
+                android:textColor="#666666"
+                android:textSize="14sp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Symptom List -->
+            <CheckBox
+                android:id="@+id/cb_headache"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Severe headache"
+                android:padding="16dp"
+                android:background="@drawable/bg_white_rounded"
+                android:buttonTint="#81D4FA"
+                android:layout_marginBottom="12dp"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/cb_vision"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Changes in vision (blurring/flashing)"
+                android:padding="16dp"
+                android:background="@drawable/bg_white_rounded"
+                android:buttonTint="#81D4FA"
+                android:layout_marginBottom="12dp"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/cb_pain"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Upper abdominal pain"
+                android:padding="16dp"
+                android:background="@drawable/bg_white_rounded"
+                android:buttonTint="#81D4FA"
+                android:layout_marginBottom="12dp"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/cb_nausea"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nausea or vomiting"
+                android:padding="16dp"
+                android:background="@drawable/bg_white_rounded"
+                android:buttonTint="#81D4FA"
+                android:layout_marginBottom="12dp"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/cb_urine"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Decreased urine output"
+                android:padding="16dp"
+                android:background="@drawable/bg_white_rounded"
+                android:buttonTint="#81D4FA"
+                android:layout_marginBottom="12dp"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/cb_breath"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Shortness of breath"
+                android:padding="16dp"
+                android:background="@drawable/bg_white_rounded"
+                android:buttonTint="#81D4FA"
+                android:layout_marginBottom="12dp"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/cb_weight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sudden weight gain"
+                android:padding="16dp"
+                android:background="@drawable/bg_white_rounded"
+                android:buttonTint="#81D4FA"
+                android:layout_marginBottom="12dp"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/cb_swelling"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Swelling of face or hands"
+                android:padding="16dp"
+                android:background="@drawable/bg_white_rounded"
+                android:buttonTint="#81D4FA"
+                android:layout_marginBottom="12dp"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btn_check_status"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="24dp"
+        android:backgroundTint="#81D4FA"
+        android:text="Check Hypertension Status"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:icon="@drawable/ic_arrow_forward"
+        app:iconGravity="textEnd"
+        app:iconTint="#FFFFFF" />
+
+</LinearLayout>

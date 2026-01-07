@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/onboarding2_background"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/onboarding_logo"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:src="@drawable/ic_pregsafe_logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:contentDescription="App Logo" />
+
+    <View
+        android:id="@+id/dashboard_illustration"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginHorizontal="24dp"
+        android:background="@drawable/ic_launcher_background"
+        android:alpha="0.2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/onboarding_logo" />
+    
+    <!-- Simplified dashboard illustration representation -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="#F0F4F8"
+        app:layout_constraintBottom_toBottomOf="@+id/dashboard_illustration"
+        app:layout_constraintEnd_toEndOf="@+id/dashboard_illustration"
+        app:layout_constraintStart_toStartOf="@+id/dashboard_illustration"
+        app:layout_constraintTop_toTopOf="@+id/dashboard_illustration">
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <View android:layout_width="40dp" android:layout_height="30dp" android:background="#4FD3C4" android:layout_marginRight="8dp"/>
+                <View android:layout_width="50dp" android:layout_height="30dp" android:background="#6C63FF" android:layout_marginRight="8dp"/>
+                <View android:layout_width="20dp" android:layout_height="30dp" android:background="#FF6584"/>
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="2dp" android:background="#D1D9E6" android:layout_marginTop="16dp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal">
+                <View android:layout_width="24dp" android:layout_height="24dp" android:background="#4FD3C4" android:layout_marginRight="16dp" />
+                <View android:layout_width="24dp" android:layout_height="24dp" android:background="#6C63FF"/>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="Track and Manage Health With Ease"
+        android:textColor="#051024"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/dashboard_illustration" />
+
+    <TextView
+        android:id="@+id/description"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="Doctors and patients both enjoy a powerful dashboard: patients can log symptoms, pain scores, and treatments, while doctors monitor progress and prescribe medicine. The app helps you stay on track with medication reminders, exercise modules, and instant access to education and support."
+        android:textColor="#4A4A4A"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title" />
+
+    <LinearLayout
+        android:id="@+id/page_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/btn_next"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <View android:layout_width="8dp" android:layout_height="8dp" android:background="#D1D9E6" android:layout_marginRight="8dp"/>
+        <View android:layout_width="24dp" android:layout_height="8dp" android:background="#051024" android:layout_marginRight="8dp"/>
+        <View android:layout_width="8dp" android:layout_height="8dp" android:background="#D1D9E6"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_next"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#051024"
+        android:text="Next"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

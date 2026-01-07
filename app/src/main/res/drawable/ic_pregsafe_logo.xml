@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Top Diamond -->
+    <path
+        android:fillColor="#4FD3C4"
+        android:pathData="M60,20 L80,45 L60,70 L40,45 Z" />
+    <!-- Bottom Diamond -->
+    <path
+        android:fillColor="#4FD3C4"
+        android:pathData="M60,50 L80,75 L60,100 L40,75 Z" />
+    <!-- Center white circle/dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+</vector>

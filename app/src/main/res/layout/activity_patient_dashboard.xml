@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFBF5">
+
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_navigation"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Bottom Navigation Mockup -->
+    <LinearLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="#FFFFFF"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:elevation="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+            <ImageView 
+                android:id="@+id/iv_nav_home"
+                android:layout_width="24dp" 
+                android:layout_height="24dp" 
+                android:src="@drawable/ic_home_teal" 
+                app:tint="#FF4B4B" />
+            <TextView 
+                android:id="@+id/tv_nav_home"
+                android:layout_width="wrap_content" 
+                android:layout_height="wrap_content" 
+                android:text="Home" 
+                android:textSize="10sp" 
+                android:textColor="#FF4B4B" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_bp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+            <ImageView 
+                android:id="@+id/iv_nav_bp"
+                android:layout_width="24dp" 
+                android:layout_height="24dp" 
+                android:src="@drawable/ic_daily_bp" 
+                app:tint="#AAAAAA" />
+            <TextView 
+                android:id="@+id/tv_nav_bp"
+                android:layout_width="wrap_content" 
+                android:layout_height="wrap_content" 
+                android:text="Daily BP" 
+                android:textSize="10sp" 
+                android:textColor="#AAAAAA" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_alerts"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+            <ImageView 
+                android:id="@+id/iv_nav_alerts"
+                android:layout_width="24dp" 
+                android:layout_height="24dp" 
+                android:src="@drawable/ic_notifications_bell" 
+                app:tint="#AAAAAA" />
+            <TextView 
+                android:id="@+id/tv_nav_alerts"
+                android:layout_width="wrap_content" 
+                android:layout_height="wrap_content" 
+                android:text="Alerts" 
+                android:textSize="10sp" 
+                android:textColor="#AAAAAA" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_profile"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+            <ImageView 
+                android:id="@+id/iv_nav_profile"
+                android:layout_width="24dp" 
+                android:layout_height="24dp" 
+                android:src="@drawable/ic_profile_person" 
+                app:tint="#AAAAAA" />
+            <TextView 
+                android:id="@+id/tv_nav_profile"
+                android:layout_width="wrap_content" 
+                android:layout_height="wrap_content" 
+                android:text="Profile" 
+                android:textSize="10sp" 
+                android:textColor="#AAAAAA" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

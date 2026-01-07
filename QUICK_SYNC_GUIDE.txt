@@ -1,0 +1,110 @@
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║          🚀 BACKEND SYNC - QUICK REFERENCE 🚀            ║
+║                                                           ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────┐
+│  EASIEST WAY TO SYNC                                      │
+└───────────────────────────────────────────────────────────┘
+
+   📁 Double-click: sync_backend.bat
+   
+   ✅ That's it! All files synced automatically.
+
+
+┌───────────────────────────────────────────────────────────┐
+│  WHAT JUST GOT SYNCED (11 PHP files + PHPMailer)         │
+└───────────────────────────────────────────────────────────┘
+
+   ✓ config.php
+   ✓ login.php
+   ✓ register.php
+   ✓ add_doctor.php
+   ✓ update_doctor.php          ← NEW! (Fixed your 404)
+   ✓ add_patient.php
+   ✓ forgot_password.php
+   ✓ reset_password.php
+   ✓ update_credentials.php
+   ✓ get_all_doctors.php
+   ✓ get_patient_profile.php
+   ✓ PHPMailer/ (entire folder)
+
+
+┌───────────────────────────────────────────────────────────┐
+│  WORKFLOW                                                 │
+└───────────────────────────────────────────────────────────┘
+
+   1. Edit PHP files in:
+      📂 MyApplication/php_backend/
+   
+   2. Run sync script:
+      🖱️ Double-click sync_backend.bat
+   
+   3. Test in app or Postman:
+      🌐 http://192.168.31.130/php_backend/
+   
+   4. Repeat as needed! 🔄
+
+
+┌───────────────────────────────────────────────────────────┐
+│  YOUR UPDATED API ENDPOINTS                               │
+└───────────────────────────────────────────────────────────┘
+
+   POST /login.php
+   POST /register.php
+   POST /add_doctor.php
+   POST /update_doctor.php        ← Use this to update doctors!
+   POST /add_patient.php
+   POST /forgot_password.php
+   POST /reset_password.php
+   POST /update_credentials.php
+   POST /get_patient_profile.php
+   GET  /get_all_doctors.php
+
+
+┌───────────────────────────────────────────────────────────┐
+│  TEST UPDATE DOCTOR (Postman)                             │
+└───────────────────────────────────────────────────────────┘
+
+   URL: http://192.168.31.130/php_backend/update_doctor.php
+   Method: POST
+   Body (JSON):
+   
+   {
+     "doctor_id": "1",
+     "username": "dr_updated",
+     "email": "doctor@updated.com",
+     "full_name": "Dr. Updated Name",
+     "doctor_id_code": "D-001",
+     "hospital_name": "New Hospital",
+     "specialist": "Gynecologist",
+     "experience_years": "15"
+   }
+
+
+┌───────────────────────────────────────────────────────────┐
+│  PRO TIPS                                                 │
+└───────────────────────────────────────────────────────────┘
+
+   💡 Create desktop shortcut for quick access
+   💡 Run sync after ANY PHP file changes
+   💡 Check XAMPP Apache is running before testing
+   💡 Use Postman to test endpoints before app testing
+
+
+┌───────────────────────────────────────────────────────────┐
+│  STATUS                                                   │
+└───────────────────────────────────────────────────────────┘
+
+   ✅ Sync scripts created
+   ✅ All PHP files synced to XAMPP
+   ✅ update_doctor.php ready to use
+   ✅ 404 error FIXED!
+   
+   🎉 You're all set! Happy coding!
+
+
+═══════════════════════════════════════════════════════════
+Need help? Check SYNC_SCRIPTS_README.md for full guide!
+═══════════════════════════════════════════════════════════
